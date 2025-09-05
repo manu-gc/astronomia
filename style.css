@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f0ff; 
+  color: #333;
+}
+
+header {
+  background: #a3d4ff; 
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #d8b3ff; 
+  border-radius: 0 0 10px 10px;
+}
+
+header h1 {
+  margin: 0;
+  color: #6a1b9a; 
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #4a148c;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #a64dff;
+  text-decoration: underline;
+}
+
+main {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+main h2 {
+  color: #7b1fa2; 
+  margin-bottom: 15px;
+}
+
+.lista-conteudo {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  width: 400px;
+}
+
+.lista-conteudo li {
+  background: #ffffff; 
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d8b3ff;
+  font-weight: 500;
+}
+
+form input, form textarea {
+  width: 400px; 
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #d8b3ff;
+  border-radius: 5px;
+  resize: none; 
+}
+
+button {
+  background: #a64dff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  margin-top: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #7b1fa2;
+}
+
+footer {
+  background: #d8b3ff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px 10px 0 0;
+  color: #333;
+}
